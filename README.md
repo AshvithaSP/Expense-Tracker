@@ -1,7 +1,10 @@
 # Smart Personal Finance & Expense Analytics System
 
-A web-based expense management application built using Python and Streamlit.
+## 🌐 Live Demo
 
+🔗 https://expense-tracker-548adxv7jennwrxv3jtxhy.streamlit.app
+
+A web-based expense management application built using Python and Streamlit.
 ## 📌 Features
 
 - Add expenses with date tracking
