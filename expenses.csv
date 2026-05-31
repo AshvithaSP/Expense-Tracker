@@ -1,2 +1,5 @@
-Amount,Category500,food
-10000,rent
+Date,Amount,Category
+2026-05-30,500,Food
+2026-05-30,1000,Travel
+2026-05-30,200,Shopping
+2026-05-31,50.0,Other
