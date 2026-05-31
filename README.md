@@ -1,14 +1,39 @@
-# Expense Tracker
+# Smart Personal Finance & Expense Analytics System
 
-A simple Python Expense Tracker.
+A web-based expense management application built using Python and Streamlit.
 
-## Features
-- Add expenses
-- View expenses
-- Store data in CSV
+## 📌 Features
 
-## Run
+- Add expenses with date tracking
+- Category-wise expense management
+- View all expense records
+- Expense summary dashboard
+- Bar chart visualization
+- Pie chart visualization
+- Budget analysis
+- Savings calculator
+- Download expense reports as CSV
+
+## 🛠 Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- Matplotlib
+
+## 📂 Project Structure
+
+Expense-Tracker/
+│
+├── app.py
+├── expense_tracker.py
+├── expenses.csv
+├── requirements.txt
+└── README.md
+
+## ▶️ Run the Project
+
+Install required packages:
 
 ```bash
-python expense_tracker.py
-```
+pip install -r requirements.txt
